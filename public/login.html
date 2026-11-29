@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IMS Campus Recruitment - Staff Login">
+    <title>Sign In - IMS Campus Recruitment</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/fonts/inter.css">
+</head>
+<body>
+    <div class="login-page">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <svg class="logo" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                        <rect width="32" height="32" rx="8" fill="currentColor"/>
+                        <path d="M8 12h16M8 16h12M8 20h8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                    <h1>IMS Campus Recruitment</h1>
+                    <p class="login-subtitle">Pipeline Tracker & AI Screening</p>
+                </div>
+
+                <form id="login-form" class="login-form" novalidate>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+                        <span id="email-error" class="error-message" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required autocomplete="current-password" aria-describedby="password-error">
+                        <span id="password-error" class="error-message" aria-live="polite"></span>
+                    </div>
+
+                    <div id="login-error" class="form-error" role="alert" aria-live="assertive"></div>
+
+                    <button type="submit" class="btn btn-primary btn-block" id="login-btn">
+                        <span class="btn-text">Sign In</span>
+                        <span class="btn-loader" aria-hidden="true"></span>
+                    </button>
+                </form>
+
+                <p class="login-footer">
+                    <a href="apply.html" class="link">Candidate? Apply here</a>
+                </p>
+
+                <p class="login-version">v1.0.0</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-label="Notifications"></div>
+
+    <!-- App Scripts -->
+    <script type="module" src="js/login.js"></script>
+</body>
+</html>

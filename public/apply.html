@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IMS Campus Recruitment - Candidate Application Portal">
+    <title>Apply - IMS Campus Recruitment</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/fonts/inter.css">
+</head>
+<body>
+    <div class="apply-page">
+        <header class="apply-header" role="banner">
+            <div class="apply-brand">
+                <svg class="brand-logo" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                    <rect width="32" height="32" rx="8" fill="currentColor"/>
+                    <path d="M8 12h16M8 16h12M8 20h8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div>
+                    <h1>IMS Campus Recruitment</h1>
+                    <p class="apply-tagline">Campus Hiring Portal</p>
+                </div>
+            </div>
+            <a href="login.html" class="btn btn-ghost btn-sm">Staff Login</a>
+        </header>
+
+        <main class="apply-main" role="main">
+            <!-- Step 1: Application Form -->
+            <section id="step-form" class="apply-step active" aria-labelledby="form-title">
+                <div class="apply-card">
+                    <div class="apply-progress" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="3" aria-label="Application progress">
+                        <div class="progress-step active" data-step="1">
+                            <span class="step-number">1</span>
+                            <span class="step-label">Your Details</span>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <span class="step-number">2</span>
+                            <span class="step-label">Eligibility</span>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <span class="step-number">3</span>
+                            <span class="step-label">Submit</span>
+                        </div>
+                    </div>
+
+                    <h2 id="form-title">Candidate Application</h2>
+                    <p class="apply-description">Fill in your details to apply for campus recruitment opportunities.</p>
+
+                    <form id="apply-form" class="apply-form" novalidate>
+                        <!-- Honeypot field (hidden from users, visible to bots) -->
+                        <input type="text" name="website" tabindex="-1" autocomplete="off" style="display: none;" aria-hidden="true">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name <span class="required" aria-hidden="true">*</span></label>
+                                <input type="text" id="name" name="name" required autocomplete="name" maxlength="100" aria-describedby="name-error">
+                                <span id="name-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" required autocomplete="email" maxlength="100" aria-describedby="email-error">
+                                <span id="email-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+                                <input type="tel" id="phone" name="phone" required autocomplete="tel" maxlength="20" placeholder="+91 98765 43210" aria-describedby="phone-error">
+                                <span id="phone-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="college">College <span class="required" aria-hidden="true">*</span></label>
+                                <select id="college" name="college_id" required aria-describedby="college-error">
+                                    <option value="">Select your college</option>
+                                </select>
+                                <span id="college-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="role">Preferred Role <span class="required" aria-hidden="true">*</span></label>
+                                <select id="role" name="role_id" required aria-describedby="role-error">
+                                    <option value="">Select a role</option>
+                                </select>
+                                <span id="role-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="graduation_year">Graduation Year <span class="required" aria-hidden="true">*</span></label>
+                                <select id="graduation_year" name="graduation_year" required aria-describedby="graduation_year-error">
+                                    <option value="">Select year</option>
+                                </select>
+                                <span id="graduation_year-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="degree">Degree <span class="required" aria-hidden="true">*</span></label>
+                                <input type="text" id="degree" name="degree" required autocomplete="off" maxlength="100" placeholder="e.g., B.Tech Computer Science" aria-describedby="degree-error">
+                                <span id="degree-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="percentage">Percentage / CGPA <span class="required" aria-hidden="true">*</span></label>
+                                <input type="text" id="percentage" name="percentage" required autocomplete="off" maxlength="20" placeholder="e.g., 85% or 8.5 CGPA" aria-describedby="percentage-error">
+                                <span id="percentage-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skills">Key Skills</label>
+                            <textarea id="skills" name="skills" rows="3" maxlength="500" placeholder="e.g., JavaScript, Python, React, SQL, Data Structures" aria-describedby="skills-hint"></textarea>
+                            <span id="skills-hint" class="form-hint">List your technical skills, separated by commas</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="projects">Projects / Internships</label>
+                            <textarea id="projects" name="projects" rows="4" maxlength="1000" placeholder="Describe your key projects, internships, or relevant experience" aria-describedby="projects-hint"></textarea>
+                            <span id="projects-hint" class="form-hint">Highlight your most relevant experience (max 1000 characters)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="achievements">Achievements / Certifications</label>
+                            <textarea id="achievements" name="achievements" rows="3" maxlength="500" placeholder="Any notable achievements, hackathons, certifications, or awards" aria-describedby="achievements-hint"></textarea>
+                            <span id="achievements-hint" class="form-hint">Optional but recommended</span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">I consent to IMS processing my personal data for recruitment purposes in accordance with the <a href="#" class="link">Privacy Policy</a>. <span class="required" aria-hidden="true">*</span></label>
+                            <span id="consent-error" class="error-message" aria-live="polite"></span>
+                        </div>
+
+                        <div id="form-error" class="form-error" role="alert" aria-live="assertive"></div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" id="prev-btn" disabled>Previous</button>
+                            <button type="button" class="btn btn-primary" id="next-btn">Next: Eligibility Check</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Step 2: Eligibility Check -->
+            <section id="step-eligibility" class="apply-step" aria-labelledby="eligibility-title" hidden>
+                <div class="apply-card">
+                    <div class="apply-progress" role="progressbar" aria-valuenow="2" aria-valuemin="1" aria-valuemax="3" aria-label="Application progress">
+                        <div class="progress-step completed" data-step="1">
+                            <span class="step-number">✓</span>
+                            <span class="step-label">Your Details</span>
+                        </div>
+                        <div class="progress-step active" data-step="2">
+                            <span class="step-number">2</span>
+                            <span class="step-label">Eligibility</span>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <span class="step-number">3</span>
+                            <span class="step-label">Submit</span>
+                        </div>
+                    </div>
+
+                    <h2 id="eligibility-title">Eligibility Check</h2>
+                    <p class="apply-description">We're checking your eligibility against the role requirements.</p>
+
+                    <div id="eligibility-loading" class="eligibility-loading" aria-live="polite">
+                        <div class="spinner" aria-hidden="true"></div>
+                        <p>Running eligibility checks...</p>
+                    </div>
+
+                    <div id="eligibility-results" class="eligibility-results" hidden>
+                        <div class="eligibility-summary" id="eligibility-summary"></div>
+
+                        <div class="gate-results" id="gate-results" role="list" aria-label="Eligibility gates">
+                            <!-- Gate results will be inserted here -->
+                        </div>
+
+                        <div class="ai-screening" id="ai-screening" role="region" aria-label="AI Screening Results">
+                            <h3>AI Fit Score</h3>
+                            <div class="ai-score-display" id="ai-score-display">
+                                <div class="score-circle" id="score-circle" role="img" aria-label="AI fit score">
+                                    <span class="score-value" id="score-value">--</span>
+                                </div>
+                                <div class="score-breakdown" id="score-breakdown">
+                                    <!-- Breakdown will be inserted here -->
+                                </div>
+                                <div class="score-explanation" id="score-explanation"></div>
+                            </div>
+                        </div>
+
+                        <div id="eligibility-error" class="eligibility-error" role="alert" aria-live="assertive"></div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" id="back-to-form">Back</button>
+                            <button type="button" class="btn btn-primary" id="submit-application" disabled>Submit Application</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Result -->
+            <section id="step-result" class="apply-step" aria-labelledby="result-title" hidden>
+                <div class="apply-card result-card">
+                    <div class="apply-progress" role="progressbar" aria-valuenow="3" aria-valuemin="1" aria-valuemax="3" aria-label="Application progress">
+                        <div class="progress-step completed" data-step="1">
+                            <span class="step-number">✓</span>
+                            <span class="step-label">Your Details</span>
+                        </div>
+                        <div class="progress-step completed" data-step="2">
+                            <span class="step-number">✓</span>
+                            <span class="step-label">Eligibility</span>
+                        </div>
+                        <div class="progress-step active" data-step="3">
+                            <span class="step-number">3</span>
+                            <span class="step-label">Submit</span>
+                        </div>
+                    </div>
+
+                    <div id="result-content" class="result-content">
+                        <!-- Result will be inserted here -->
+                    </div>
+
+                    <div class="result-actions">
+                        <a href="apply.html" class="btn btn-primary">Submit Another Application</a>
+                        <a href="login.html" class="btn btn-secondary">Staff Login</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="apply-footer" role="contentinfo">
+            <p>&copy; 2025 IMS Campus Recruitment. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-label="Notifications"></div>
+
+    <!-- App Scripts -->
+    <script type="module" src="js/apply.js"></script>
+</body>
+</html>
